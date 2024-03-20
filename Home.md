@@ -4,5 +4,5 @@
 ВНИМАНИЕ!!! Бот работает в тестовом режиме, поэтому могут быть ошибки... Спасибо за понимание...
 ```
 
-👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022&permissions=8&scope=bot)
+
 
