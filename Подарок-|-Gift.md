@@ -1,5 +1,8 @@
 Теперь вы сможете забрать подарок у бота, что для этого нужно
 
+👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022&permissions=8&scope=bot)
+🍩 [Donat](https://www.donationalerts.com/r/deemak)
+
 1. Проверить статус у бота. У него должен появиться значок 🎁
 
 ![image](https://github.com/DevDrift/rf4-bot/assets/19922232/71ea8bc5-9213-44b0-919a-bc3696207fff)
