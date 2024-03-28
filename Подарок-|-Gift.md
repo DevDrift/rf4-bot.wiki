@@ -2,6 +2,7 @@
 
 👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022&permissions=8&scope=bot)
 🍩 [Donat](https://www.donationalerts.com/r/deemak)
+🎁 [List of gifts](https://github.com/DevDrift/rf4-bot/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%BE%D0%B2-%7C-List-of-gifts)
 
 1. Проверить статус у бота. У него должен появиться значок 🎁
 
