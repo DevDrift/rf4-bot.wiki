@@ -12,7 +12,7 @@
 ```
 /gift
 ```
-3. В появившемся окне ввести свой ник в игре "Русская рыбалка 4"
+3. В появившемся окне ввести свой ник в игре ["Русская рыбалка 4"](https://store.steampowered.com/app/766570/Russian_Fishing_4/)
 
 ![image](https://github.com/DevDrift/rf4-bot/assets/19922232/e85ad3da-461e-4db7-90cf-e6f9c51baeec)
 
