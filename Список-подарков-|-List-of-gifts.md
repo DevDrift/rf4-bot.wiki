@@ -19,3 +19,9 @@
 |Мотыль (Bloodworm)|30|6|
 |Червь навозный (Dung worm)|30|5|
 |Выползок (Crawling out)|30|2|
+
+Премиум | Premium
+---
+|Name|Count|%|
+|----|-----|-|
+|Премиум 7 дней (Premium 7 days)|1|1|
