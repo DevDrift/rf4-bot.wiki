@@ -3,9 +3,6 @@
 ---
 Для участников [дискорд сервера](https://discord.gg/wrTaqyEzN6) есть бонус + **2%** к шансу, для всех наград
 
-For members of [discord server](https://discord.gg/wrTaqyEzN6) there is a bonus + **2%** chance for all rewards
-
-
 Еда и продукты | Food and products
 ---
 |Name|Count|%|
