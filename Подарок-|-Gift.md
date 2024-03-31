@@ -23,7 +23,7 @@
 ---
 После успешного выполнения запроса, вы получите уведомление. По ссылке вы сможете отслеживать статус выполнения.
 
-![image](https://github.com/DevDrift/rf4-bot/assets/19922232/ec9feff3-61ef-4d6b-8cd6-206d2fabe752)
+![image](https://github.com/DevDrift/rf4-bot/assets/19922232/ceac1c48-e5bc-4717-8c84-9f449d7115e3)
 
 ---
 * Награда обновляется каждые 4 часа
