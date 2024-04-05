@@ -7,6 +7,8 @@
 [![expecting gifts](https://img.shields.io/github/issues-search/DevDrift/rf4-bot?query=%20is%3Aopen%20label%3Agift&style=plastic&label=expecting%20gifts)](https://github.com/DevDrift/rf4-bot/issues?q=is%3Aopen+is%3Aissue)
 [![gifts given out](https://img.shields.io/github/issues-search/DevDrift/rf4-bot?query=%20is%3Aclosed%20label%3Agift&style=plastic&label=gifts%20given%20out&color=FFFF00)](https://github.com/DevDrift/rf4-bot/issues?q=is%3Aissue+is%3Aclosed+label%3Agift)
 
+[![RF4 discord bot](https://img.youtube.com/vi/v69Bqn7fzmw/maxresdefault.jpg)](https://www.youtube.com/watch?v=v69Bqn7fzmw)
+
 1. Проверить статус у бота. У него должен появиться значок 🎁
 
 ![image](https://github.com/DevDrift/rf4-bot/assets/19922232/71ea8bc5-9213-44b0-919a-bc3696207fff)
