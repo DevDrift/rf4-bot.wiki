@@ -1,4 +1,3 @@
-# Совет | Advice
 Бот сможет дать вам совет (подсказку), достаточно просто спросить его
 
 🐟 [Список рыб | List of fish](https://github.com/DevDrift/rf4-bot/wiki/%D0%91%D0%B0%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D1%8B%D0%B1%D0%B0%D1%85)
