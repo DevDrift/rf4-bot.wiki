@@ -5,8 +5,14 @@
 🎁 [Подарок | Gift](https://github.com/DevDrift/rf4-bot/wiki/%D0%9F%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA-%7C-Gift)
 🍩 [Donat](https://www.donationalerts.com/r/deemak)
 
+
+**RU**
 ```
 @RF4 совет
+```
+**EN**
+```
+@RF4 advice
 ```
 
 ![image](https://github.com/DevDrift/rf4-bot/assets/19922232/6fd43239-9de9-445c-a02a-c7101e808563)
