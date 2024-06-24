@@ -11,3 +11,5 @@
 🔮 [Совет | Advice](https://github.com/DevDrift/rf4-bot/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82-%7C-Advice)
 
 🍩 [Donat](https://www.donationalerts.com/r/deemak)
+
+🔮 [Статистика | Statistics](https://github.com/DevDrift/rf4-bot/wiki/%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0-%7C-Stat)
