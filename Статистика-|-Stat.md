@@ -47,3 +47,4 @@ fr
 cn
 de
 ```
+![image](https://github.com/DevDrift/rf4-bot/assets/19922232/1ee43654-40a8-46f1-9e4c-15f43449deb7)
