@@ -27,3 +27,23 @@
 ```
 
 ![image](https://github.com/DevDrift/rf4-bot/assets/19922232/463b90b4-774e-4eff-8c47-dde76cc087a5)
+
+
+## Топ приманок (наживок) по всему водоему выбранного региона | Top lures throughout the pond by region
+Вы можете запросить статистику по всем приманкам, выбранного водоема и региона.
+```
+!rf4-bite-region-ru р. Яма
+```
+### Список регионов | Regions
+:ru: | :jp: | :kr: | :poland: | :us: | :england: | :fr: | :cn: | :de:
+```
+ru 
+jp
+kr
+pl
+us
+en
+fr
+cn
+de
+```
