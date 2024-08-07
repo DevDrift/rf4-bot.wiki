@@ -1,5 +1,3 @@
-## Права доступа | Access rights
-
 Для управления правами доступа вам нужно зайти в **Настройки сервера**
 
 ![image](https://github.com/user-attachments/assets/8b2678de-56e1-4d98-9af3-e19aaa0b92a5)
