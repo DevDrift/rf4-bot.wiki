@@ -1,4 +1,4 @@
-👉 [Добавить бота | Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022&permissions=8&scope=bot)
+👉 [Добавить бота | Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
 
 🔧 [Настройка и роли | Access rights](https://github.com/DevDrift/rf4-bot/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B0-%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%D0%B0-%7C-Access-rights)
 
