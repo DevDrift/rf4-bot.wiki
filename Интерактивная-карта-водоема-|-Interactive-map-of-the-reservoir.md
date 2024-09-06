@@ -1,4 +1,8 @@
 Теперь вы с легкостью сможете нати точку по координатам.
+
+👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
+🍩 [Donat](https://www.donationalerts.com/r/deemak)
+
 Для этого нужно спросить у бота.
 
 **RU**
