@@ -1,4 +1,8 @@
 ## Топ приманок (наживок) по всему водоему | Top lures throughout the pond
+
+👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
+🍩 [Donat](https://www.donationalerts.com/r/deemak)
+
 Вы можете запросить статистику по всем приманкам, выбранного водоема.
 ```
 Обновление происходит каждые 10 минут | Updates occur every 10 minutes
