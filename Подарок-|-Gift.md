@@ -1,8 +1,7 @@
-🐟 [Список рыб | List of fish](https://github.com/DevDrift/rf4-bot/wiki/%D0%91%D0%B0%D0%B7%D0%B0-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-%D0%BE-%D1%80%D1%8B%D0%B1%D0%B0%D1%85)
-📌 [Команды | Commands](https://github.com/DevDrift/rf4-bot/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%8B)
-🍩 [Donat](https://www.donationalerts.com/r/deemak)
-
 Вы сможете забрать подарок у бота, что для этого нужно
+
+👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
+🍩 [Donat](https://www.donationalerts.com/r/deemak)
 
 Внимание (Attention) !!!
 ```
