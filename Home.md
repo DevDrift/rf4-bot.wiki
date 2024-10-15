@@ -1,6 +1,13 @@
 # RF4 | Discord bot
 Вы хотите удивить участников вашего дискорд сервера, но не знаете как. Этот бот именно для вас. Локации Карты Рыба И многое другое станет доступно с интерактивным ботом.
 
+## [Telegram](https://t.me/RF4DevDriftBot)
+
+![image](https://github.com/user-attachments/assets/7d6e8148-7cc8-4df0-9300-2328a8dd45f4)
+
+
+## Discord
+
 👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
 🍩 [Donat](https://www.donationalerts.com/r/deemak)
 
