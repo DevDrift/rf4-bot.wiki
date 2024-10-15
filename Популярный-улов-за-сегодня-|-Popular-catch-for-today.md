@@ -1,5 +1,14 @@
 Доуступна комада, которая покажет вам актуальный улов за сегодня.
 
+
+# [Telegram](https://t.me/RF4DevDriftBot)
+
+![image](https://github.com/user-attachments/assets/cd672854-d7fd-4ae4-87b2-b05bcc3ce2c7)
+
+
+
+# Discord
+
 ```
 !rf4-top-fish
 ```
