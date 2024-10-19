@@ -1,6 +1,5 @@
 Вы сможете забрать подарок у бота, что для этого нужно
 
-👉 [Add bot](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
 🍩 [Donat](https://www.donationalerts.com/r/deemak)
 
 Внимание (Attention) !!!
@@ -8,6 +7,17 @@
 - Подарки доступны только в России и СНГ
 - Gifts are only available in Russia and the CIS
 ```
+👉 [Telegram](https://t.me/RF4DevDriftBot)
+
+![image](https://github.com/user-attachments/assets/f4edb3ec-4762-47eb-9b12-39f1c9d28260)
+
+Нужно написать в чате слово подарок и рядом ваш ник в игре
+
+```
+подарок НикНейм
+```
+
+👉 [Dicord](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
 
 [![expecting gifts](https://img.shields.io/github/issues-search/DevDrift/rf4-bot?query=%20is%3Aopen%20label%3Agift&style=plastic&label=expecting%20gifts)](https://github.com/DevDrift/rf4-bot/issues?q=is%3Aopen+is%3Aissue)
 [![gifts given out](https://img.shields.io/github/issues-search/DevDrift/rf4-bot?query=%20is%3Aclosed%20label%3Agift&style=plastic&label=gifts%20given%20out&color=FFFF00)](https://github.com/DevDrift/rf4-bot/issues?q=is%3Aissue+is%3Aclosed+label%3Agift)
