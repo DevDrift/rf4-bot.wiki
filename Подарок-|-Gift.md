@@ -4,8 +4,9 @@
 
 Внимание (Attention) !!!
 ```
-- Подарки доступны только в России и СНГ
-- Gifts are only available in Russia and the CIS
+- Подарки доступны только в России и СНГ (Gifts are only available in Russia and the CIS)
+- Награда будет выдана только на одна, если вы использовали две платформы телеграм и дискорд, для получения награды (The reward will be given only for one if you used two platforms telegram and discord)
+
 ```
 👉 [Telegram](https://t.me/RF4DevDriftBot)
 
