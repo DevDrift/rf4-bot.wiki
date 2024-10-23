@@ -21,17 +21,13 @@
 далее выбрать нужный регион и списка
 
 ![image](https://github.com/user-attachments/assets/6da7b326-cf53-4560-9170-83bf9db1c0f4)
-
-далее выбрать нужный водоем
-
 ![image](https://github.com/user-attachments/assets/0df8ce8b-cfb8-4ccc-9f85-9ddd6c94b617)
 
+далее выбрать нужный водоем
 выбрать рыбу
 
 ![image](https://github.com/user-attachments/assets/1e00594e-2755-456c-b40c-af7c8ee381e1)
-
-
-
+![image](https://github.com/user-attachments/assets/a4f727d4-302e-4f1d-b986-90409cc6961c)
 
 ## [Discord](https://discord.com/oauth2/authorize?client_id=1215925050130174022)
 
